@@ -1,0 +1,5 @@
+# Base SQLite générée au lancement (recréée et remplie par le seed)
+*.db
+
+# Binaires compilés
+*.exe

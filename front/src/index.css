@@ -1,0 +1,8 @@
+/* Le style est dans App.css. On neutralise celui du template Vite. */
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
